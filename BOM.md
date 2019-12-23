@@ -9,4 +9,5 @@ RPI Camera V2 NoIR | https://in.element14.com/raspberry-pi/rpi-noir-camera-board
 REES52 L293D | https://rees52.com/arduino-modules/104-l293d-motor-driver-module-for-robot-car-using-arduino-boards-ml001 | 120 Rs
 MI Power Bank | https://www.amazon.in/Mi-10000mAH-Li-Polymer-Power-Charging/dp/B07VZRJQX1/ref=sr_1_1?crid=57ULW71VGAAK&keywords=mi+power+banks+10000mah+original&qid=1577103053&sprefix=mi+power+bank%2Caps%2C290&sr=8-1 | 1000 Rs
 Arduino Uno with GPIO Hat | - | -
+Bot Chassis Fiber Cutting | - | -
 **Total** |  | **16209 Rs**
