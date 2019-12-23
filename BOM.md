@@ -6,4 +6,6 @@ REES52 2Pcs Plastic Tire Wheel with Gear Motor Dual Shaft | https://www.amazon.i
 REES52 Double Speed Measuring Module with Photoelectric Encoders | https://www.amazon.in/REES52-Measuring-Photoelectric-Encoders-Experiment/dp/B07FCP6FZZ/ref=sr_1_3?keywords=REES52+encoder&qid=1561707465&s=gateway&sr=8-3 | 490 Rs
 RPI Camera V2 NoIR | https://in.element14.com/raspberry-pi/rpi-noir-camera-board/raspberry-pi-noir-camera-board/dp/2510729 | 2274 Rs
 REES52 L293D | https://rees52.com/arduino-modules/104-l293d-motor-driver-module-for-robot-car-using-arduino-boards-ml001 | 120 Rs
-**Total** | | **5209 Rs**
+MI Power Bank | https://www.amazon.in/Mi-10000mAH-Li-Polymer-Power-Charging/dp/B07VZRJQX1/ref=sr_1_1?crid=57ULW71VGAAK&keywords=mi+power+banks+10000mah+original&qid=1577103053&sprefix=mi+power+bank%2Caps%2C290&sr=8-1 | 1000 Rs
+Arduino Uno with GPIO Hat | - | -
+**Total** |  | **5209 Rs**
